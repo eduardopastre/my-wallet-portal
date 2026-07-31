@@ -9,17 +9,17 @@ export default function Home() {
       </div>
 
       <div>
-        <Button path="/login" children="Login" />
+        <LinkButton path="/login" children="Login" />
       </div>
 
       <div>
-        <Button path="/register" children="Se Cadastrar" />
+        <LinkButton path="/register" children="Se Cadastrar" />
       </div>
     </>
   );
 }
 
-function Button({ children, path }: { children: string; path: string }) {
+function LinkButton({ children, path }: { children: string; path: string }) {
   return (
     <Link href={path}>
       {children}
