@@ -1,8 +1,8 @@
 export default function LoginPage() {
   return (
     <div>
-      <h1>Login</h1>
-      <p>Please log in to your account.</p>
+      <h1>Página de Login</h1>
+      <p>Em construção</p>
     </div>
   );
 }

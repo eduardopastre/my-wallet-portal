@@ -9,20 +9,20 @@ export default function Home() {
       </div>
 
       <div>
-        <Button path="/login">Login</Button>
+        <Button path="/login" children="Login" />
       </div>
 
       <div>
-        <Button path="/register">Se Cadastrar</Button>
+        <Button path="/register" children="Se Cadastrar" />
       </div>
     </>
   );
 }
 
-function Button({ children, path }: { children: React.ReactNode; path: string }) {
+function Button({ children, path }: { children: string; path: string }) {
   return (
-    <button>
-      <Link href={path}>{children}</Link>
-    </button>
+    <Link href={path}>
+      {children}
+    </Link>
   );
 }
